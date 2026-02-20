@@ -1,0 +1,47 @@
+{
+  "best_model": "logreg_C_4_sigmoid",
+  "cv_results": [
+    {
+      "name": "logreg_C_4_sigmoid",
+      "mean_auc": 0.8574212105787788,
+      "std_auc": 0.014999092544929581
+    },
+    {
+      "name": "logreg_C_2_sigmoid",
+      "mean_auc": 0.8520185149837756,
+      "std_auc": 0.014796478704504751
+    },
+    {
+      "name": "logreg_C_1_sigmoid",
+      "mean_auc": 0.8439445080698181,
+      "std_auc": 0.015369942901562402
+    },
+    {
+      "name": "linearsvc_C_1_sigmoid",
+      "mean_auc": 0.8388917520307098,
+      "std_auc": 0.019010523877175275
+    }
+  ],
+  "feature_cols_structured": [
+    "log_budget",
+    "log_revenue",
+    "log_vote_count",
+    "runtime",
+    "is_award_season_release",
+    "is_drama",
+    "is_history",
+    "is_war",
+    "cast_size",
+    "director_count",
+    "writer_count",
+    "has_prestige_production"
+  ],
+  "tfidf_max_features": 4000,
+  "text_source_col": "overview",
+  "score_definition": "OscarBaitScore = 100 * nomination_probability",
+  "year_filter": {
+    "enabled": false,
+    "start": 1980,
+    "end": 2024
+  }
+}

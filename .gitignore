@@ -1,0 +1,43 @@
+# Environments & Secrets
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+!.env.test
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+
+# Airflow
+airflow/logs/
+airflow/airflow.cfg
+airflow/airflow.db
+airflow/webserver_config.py
+
+# ML Artifacts (Large Files)
+ml/oscar/
+*.joblib
+*.pkl
+*.h5
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Project Specific
+temp_lb_dump.html
+frontend_old/
